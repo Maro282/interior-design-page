@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+/* Handled style */
+
+* {
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+:root {
+  scroll-behavior: smooth;
+}
+
+p {
+  color: #545454;
+}
+
+.comment p {
+  color: rgba(255, 255, 225, 0.8);
+}
+
+.main-list-item {
+  @apply text-gray-400 font-semibold hover:cursor-pointer;
+}
+
+.nav-link {
+  @apply hover:text-black  transition-all duration-300 relative;
+}
+
+.active {
+  @apply text-black before:w-full before:content-[""] before:absolute before:bg-black before:w-full before:h-0.5 before:left-0 before:-bottom-1;
+}
+
+.btn {
+  @apply bg-black text-white rounded-md border-1 border-black transition duration-300 hover:bg-transparent hover:cursor-pointer hover:text-black;
+}
+
+.custom-before::before {
+  @apply absolute content-[""] w-[50px] h-[50px] lg:w-[100px]  lg:h-[100px] border-2 border-black top-0 transform -translate-[20%] -z-10 rounded-[2px];
+}
+
+.service-custom-before::before {
+  @apply absolute content-[""] h-[2px] w-[60px] bg-black top-1/2 right-[100%]  transform -translate-y-1/2;
+}
+
+.list-item {
+  @apply text-[#545454] hover:cursor-pointer max-w-fit hover:px-3 transition-all duration-500 hover:text-[#fff] hover:bg-gray-500 transform hover:translate-x-2;
+}
+
+.service-card-hover:hover {
+  @apply hover:shadow-xl hover:cursor-pointer shadow-gray-400 transform transition-all duration-200 hover:translate-1.5;
+}
+
+.fixed-nav {
+  @apply fixed bg-white shadow-2xl z-50 left-1/2 transform  -translate-x-1/2 rotate-[360deg];
+}
+
+.custom-icon-before::before {
+  @apply absolute content-[""] h-[50px] w-[2px] bg-black top-[120%];
+}
+
+.active-list-small-screens {
+  @apply bg-gray-200 text-black;
+}
